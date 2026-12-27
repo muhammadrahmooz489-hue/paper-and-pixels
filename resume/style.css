@@ -1,0 +1,16 @@
+body { font-family: "Times New Roman", serif; margin: 20px; color: #111; }
+
+/* Title running across the top with dark blue bars above and below */
+#header { border-top: 3px solid darkblue; border-bottom: 3px solid darkblue; text-align: center; }
+#header h1 { margin: 8px 0; font-variant: small-caps; color: darkblue; font-weight: normal; }
+
+/* Content on the left, sidebar on the right */
+#page { display: flex; gap: 40px; margin-top: 16px; align-items: flex-start; }
+#content { flex: 2; }
+#sidebar { flex: 1; border: 2px solid darkblue; padding: 4px 18px; }
+
+h2 { color: darkblue; font-size: 1.2rem; font-weight: normal; border-bottom: 1px solid darkblue; padding-bottom: 3px; }
+.bold { font-weight: bold; }
+.value { color: #333; }
+
+@media (max-width: 650px) { #page { flex-direction: column; } #sidebar { align-self: stretch; } }

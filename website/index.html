@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>M. Rahmooz - Personal Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="top">
+    <img src="images/avatar.svg" alt="Profile picture" width="110">
+    <h1>M. Rahmooz</h1>
+    <p>University student and web developer</p>
+    <nav>
+      <a href="#about">About</a> <a href="#education">Education</a> <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a> <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Image map: each coloured block is a link to a section -->
+    <img src="images/map.svg" alt="Section map" usemap="#sections" width="600" height="80" class="map">
+    <map name="sections">
+      <area shape="rect" coords="0,0,200,80" href="#about" alt="About">
+      <area shape="rect" coords="200,0,400,80" href="#projects" alt="Projects">
+      <area shape="rect" coords="400,0,600,80" href="#contact" alt="Contact">
+    </map>
+
+    <section id="about">
+      <h2>Short Biography</h2>
+      <p>I am a <b>university student</b> from <i>Pakistan</i>. I like <u>building websites</u> and I am
+         learning <mark>full stack web development</mark>.</p>
+    </section>
+
+    <section id="education">
+      <h2>Education and Training</h2>
+      <table>
+        <tr><th>Place</th><th>Course</th><th>Period</th></tr>
+        <tr><td>UIT University</td><td>Undergraduate studies</td><td>2024 - present</td></tr>
+        <tr><td>UIT University</td><td>Advanced Web Engineering (CED-329)</td><td>Current</td></tr>
+      </table>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <ol>
+        <li><strong>Body Shape</strong> - a gym website.</li>
+        <li><strong>Lumi&egrave;re</strong> - a cosmetics startup website.</li>
+        <li><strong>F1 project</strong> - a React application.</li>
+      </ol>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul><li>HTML and CSS</li><li>JavaScript and React</li><li>C++ and Python</li><li>Git and GitHub</li></ul>
+    </section>
+
+    <section id="links">
+      <h2>Useful Links</h2>
+      <p><a href="https://developer.mozilla.org" target="_blank">MDN Web Docs</a> |
+         <a href="https://react.dev" target="_blank">React</a></p>
+      <a href="https://github.com/muhammadrahmooz489-hue" target="_blank"><img src="images/github.svg" alt="GitHub"></a>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <form onsubmit="event.preventDefault(); document.getElementById('sent').textContent='Thank you! Your message has been noted.';">
+        <label for="name">Name</label><input id="name" type="text" required>
+        <label for="email">Email</label><input id="email" type="email" required>
+        <label for="msg">Message</label><textarea id="msg" rows="3" required></textarea>
+        <button type="submit">Send</button>
+        <p id="sent"></p>
+      </form>
+    </section>
+    <p><a href="#top">Back to top</a></p>
+  </main>
+  <footer>&copy; 2026 M. Rahmooz</footer>
+</body>
+</html>
